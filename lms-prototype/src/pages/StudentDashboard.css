@@ -1,0 +1,138 @@
+.student-dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.welcome-banner {
+    margin-bottom: var(--space-xl);
+}
+
+.welcome-banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-xs);
+}
+
+.welcome-banner p {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+}
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-xl);
+}
+
+.classes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.class-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    transition: transform var(--transition-fast);
+}
+
+.class-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary-light);
+}
+
+.class-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.class-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.grade-badge {
+    background: var(--color-primary-glow);
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.teacher-name {
+    color: var(--color-text-muted);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.class-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--space-sm);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.next-class {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+    color: var(--color-text-dim);
+}
+
+.assignments-section h2 {
+    margin-bottom: var(--space-md);
+}
+
+.assignments-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.assignment-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+}
+
+.assignment-card.urgent {
+    border-left: 3px solid #f87171;
+}
+
+.assignment-icon {
+    background: var(--glass-bg);
+    padding: var(--space-sm);
+    border-radius: var(--radius-md);
+    color: var(--color-primary-light);
+}
+
+.assignment-info {
+    flex: 1;
+}
+
+.assignment-info h4 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.assignment-info p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+
+.urgent-icon {
+    color: #f87171;
+}
+
+@media (max-width: 1024px) {
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+}

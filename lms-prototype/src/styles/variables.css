@@ -1,0 +1,49 @@
+:root {
+    /* Colors */
+    --primary-hue: 250;
+    /* Violet */
+    --primary-sat: 80%;
+    --primary-light: 60%;
+
+    --color-primary: hsl(var(--primary-hue), var(--primary-sat), var(--primary-light));
+    --color-primary-dark: hsl(var(--primary-hue), var(--primary-sat), 40%);
+    --color-primary-glow: hsla(var(--primary-hue), var(--primary-sat), var(--primary-light), 0.5);
+
+    --color-bg: #0f0c29;
+    --color-bg-gradient: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+
+    --color-text-main: #ffffff;
+    --color-text-muted: rgba(255, 255, 255, 0.7);
+    --color-text-dim: rgba(255, 255, 255, 0.4);
+
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --glass-blur: blur(12px);
+
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+
+    /* Radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-full: 9999px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
+
+/* Dark Mode Defaults (Implicit in this design) */
+body {
+    background: var(--color-bg);
+    background-image: var(--color-bg-gradient);
+    background-attachment: fixed;
+    color: var(--color-text-main);
+}
